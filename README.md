@@ -32,11 +32,11 @@ Priority projects are manually curated and then auto-filled with recent repos fo
 ### Recently updated repositories
 
 <!-- RECENT_REPOS:START -->
+- 2026-12-08: [Safari_Tabs_Archiver](https://github.com/AMElashal26/Safari_Tabs_Archiver) (n/a)
 - 2026-11-15: [zshrc-utlity-functions](https://github.com/AMElashal26/zshrc-utlity-functions) (n/a)
 - 2026-10-20: [tab-forensics](https://github.com/AMElashal26/tab-forensics) (Python)
 - 2026-10-20: [safari-reading-list](https://github.com/AMElashal26/safari-reading-list) (Python)
 - 2026-06-23: [learning-github-actions](https://github.com/AMElashal26/learning-github-actions) (n/a)
-- 2026-05-22: [reddit_scraper-context](https://github.com/AMElashal26/reddit_scraper-context) (n/a)
 <!-- RECENT_REPOS:END -->
 
 ### Recent public activity
@@ -76,5 +76,5 @@ Priority projects are manually curated and then auto-filled with recent repos fo
 - [Template D](/docs/landing-page/templates/template-d.md)
 
 Last updated: <!-- UPDATED:START -->
-2026-12-07
+2026-12-08
 <!-- UPDATED:END -->
