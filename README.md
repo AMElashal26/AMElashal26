@@ -32,7 +32,7 @@ Priority projects are manually curated and then auto-filled with recent repos fo
 ### Recently updated repositories
 
 <!-- RECENT_REPOS:START -->
-- 2026-12-08: [Safari_Tabs_Archiver](https://github.com/AMElashal26/Safari_Tabs_Archiver) (n/a)
+- 2026-12-09: [Safari_Tabs_Archiver](https://github.com/AMElashal26/Safari_Tabs_Archiver) (n/a)
 - 2026-11-15: [zshrc-utlity-functions](https://github.com/AMElashal26/zshrc-utlity-functions) (n/a)
 - 2026-10-20: [tab-forensics](https://github.com/AMElashal26/tab-forensics) (Python)
 - 2026-10-20: [safari-reading-list](https://github.com/AMElashal26/safari-reading-list) (Python)
@@ -42,11 +42,11 @@ Priority projects are manually curated and then auto-filled with recent repos fo
 ### Recent public activity
 
 <!-- ACTIVITY:START -->
+- 2026-12-08: created branch docs/markdown-readback-test in AMElashal26/Safari_Tabs_Archiver
+- 2026-12-08: pushed 0 commit(s) to AMElashal26/Safari_Tabs_Archiver
+- 2026-12-08: pushed 0 commit(s) to AMElashal26/Safari_Tabs_Archiver
 - 2026-11-17: WatchEvent in Mabrar92/Data-Analysis-Projects-Portfolio
 - 2026-11-17: WatchEvent in google-gemini/gemini-api-cli
-- 2026-11-17: WatchEvent in tmux/tmux
-- 2026-11-17: WatchEvent in alichtman/shallow-backup
-- 2026-11-15: pushed 0 commit(s) to AMElashal26/zshrc-utlity-functions
 <!-- ACTIVITY:END -->
 
 ### Language mix (approximate)
@@ -76,5 +76,5 @@ Priority projects are manually curated and then auto-filled with recent repos fo
 - [Template D](/docs/landing-page/templates/template-d.md)
 
 Last updated: <!-- UPDATED:START -->
-2026-12-08
+2026-12-09
 <!-- UPDATED:END -->
