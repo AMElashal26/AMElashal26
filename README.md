@@ -26,17 +26,17 @@ Priority projects are manually curated and then auto-filled with recent repos fo
 - [what-should-i-do](https://github.com/AMElashal26/what-should-i-do): Small product experiment with TypeScript and rapid iteration. · domain: product experiment · maturity: prototype · impact: medium
 - [Javascript-Slot-Machine](https://github.com/AMElashal26/Javascript-Slot-Machine): Hands-on JavaScript project focused on interaction and logic. · domain: frontend · maturity: learning · impact: medium
 - [Portfolio](https://github.com/AMElashal26/Portfolio): Portfolio project showcasing selected work and presentation direction. · domain: portfolio · maturity: active · impact: medium
-- [zshrc-utlity-functions](https://github.com/AMElashal26/zshrc-utlity-functions): Helpful, cool, interesting utility functions, aliases, ideas, etc for the zshrc functionality
+- [solar-activity-biodata](https://github.com/AMElashal26/solar-activity-biodata): syncing NASA API of solar activity attempting to link with activity data · Python
 <!-- PROJECTS:END -->
 
 ### Recently updated repositories
 
 <!-- RECENT_REPOS:START -->
+- 2026-12-14: [solar-activity-biodata](https://github.com/AMElashal26/solar-activity-biodata) (Python)
+- 2026-12-14: [zshrc-utlity-functions](https://github.com/AMElashal26/zshrc-utlity-functions) (n/a)
 - 2026-12-09: [Safari_Tabs_Archiver](https://github.com/AMElashal26/Safari_Tabs_Archiver) (n/a)
-- 2026-11-15: [zshrc-utlity-functions](https://github.com/AMElashal26/zshrc-utlity-functions) (n/a)
 - 2026-10-20: [tab-forensics](https://github.com/AMElashal26/tab-forensics) (Python)
 - 2026-10-20: [safari-reading-list](https://github.com/AMElashal26/safari-reading-list) (Python)
-- 2026-06-23: [learning-github-actions](https://github.com/AMElashal26/learning-github-actions) (n/a)
 <!-- RECENT_REPOS:END -->
 
 ### Recent public activity
@@ -52,10 +52,10 @@ Priority projects are manually curated and then auto-filled with recent repos fo
 ### Language mix (approximate)
 
 <!-- LANGUAGES:START -->
-- Python: 69.3%
-- Shell: 17.8%
-- TypeScript: 8.6%
-- HTML: 2.6%
+- Python: 70.8%
+- Shell: 16.9%
+- TypeScript: 8.2%
+- HTML: 2.4%
 - Makefile: 0.6%
 - Dockerfile: 0.5%
 <!-- LANGUAGES:END -->
@@ -76,5 +76,5 @@ Priority projects are manually curated and then auto-filled with recent repos fo
 - [Template D](/docs/landing-page/templates/template-d.md)
 
 Last updated: <!-- UPDATED:START -->
-2026-12-13
+2026-12-15
 <!-- UPDATED:END -->
