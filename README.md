@@ -26,13 +26,13 @@ Priority projects are manually curated and then auto-filled with recent repos fo
 - [what-should-i-do](https://github.com/AMElashal26/what-should-i-do): Small product experiment with TypeScript and rapid iteration. · domain: product experiment · maturity: prototype · impact: medium
 - [Javascript-Slot-Machine](https://github.com/AMElashal26/Javascript-Slot-Machine): Hands-on JavaScript project focused on interaction and logic. · domain: frontend · maturity: learning · impact: medium
 - [Portfolio](https://github.com/AMElashal26/Portfolio): Portfolio project showcasing selected work and presentation direction. · domain: portfolio · maturity: active · impact: medium
-- [solar-activity-biodata](https://github.com/AMElashal26/solar-activity-biodata): syncing NASA API of solar activity attempting to link with activity data · Python
+- [solar-activity-biodata](https://github.com/AMElashal26/solar-activity-biodata): syncing NASA API of solar activity attempting to link with activity data · Jupyter Notebook
 <!-- PROJECTS:END -->
 
 ### Recently updated repositories
 
 <!-- RECENT_REPOS:START -->
-- 2026-12-15: [solar-activity-biodata](https://github.com/AMElashal26/solar-activity-biodata) (Python)
+- 2026-12-21: [solar-activity-biodata](https://github.com/AMElashal26/solar-activity-biodata) (Jupyter Notebook)
 - 2026-12-14: [zshrc-utlity-functions](https://github.com/AMElashal26/zshrc-utlity-functions) (n/a)
 - 2026-12-09: [Safari_Tabs_Archiver](https://github.com/AMElashal26/Safari_Tabs_Archiver) (n/a)
 - 2026-10-20: [tab-forensics](https://github.com/AMElashal26/tab-forensics) (Python)
@@ -52,12 +52,12 @@ Priority projects are manually curated and then auto-filled with recent repos fo
 ### Language mix (approximate)
 
 <!-- LANGUAGES:START -->
-- Python: 76.2%
-- Shell: 13.8%
-- TypeScript: 6.7%
-- HTML: 2.0%
-- Makefile: 0.5%
-- Dockerfile: 0.4%
+- Jupyter Notebook: 69.1%
+- HTML: 19.1%
+- Python: 9.4%
+- Shell: 1.5%
+- TypeScript: 0.7%
+- Makefile: 0.1%
 <!-- LANGUAGES:END -->
 
 ### Work with me
@@ -76,5 +76,5 @@ Priority projects are manually curated and then auto-filled with recent repos fo
 - [Template D](/docs/landing-page/templates/template-d.md)
 
 Last updated: <!-- UPDATED:START -->
-2026-12-21
+2026-12-22
 <!-- UPDATED:END -->
